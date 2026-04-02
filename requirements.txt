@@ -1,0 +1,29 @@
+# ==============================================================================
+# DataClean Pro v4 — Requirements
+# Instalar con: pip install -r requirements.txt
+# Ejecutar con: streamlit run dataclean_pro_v4.py
+# ==============================================================================
+ 
+# --- Core ---
+streamlit>=1.32.0
+pandas>=2.0.0
+numpy>=1.24.0
+ 
+# --- Lectura de archivos ---
+openpyxl>=3.1.0          # Lectura/escritura .xlsx
+xlrd>=2.0.0              # Lectura .xls (formato antiguo)
+XlsxWriter>=3.1.0        # Exportar Excel con formato
+pyarrow>=14.0.0          # Lectura .parquet y .json optimizado
+ 
+# --- Detección de encoding ---
+chardet>=5.0.0
+ 
+# --- Estadísticas y outliers ---
+scipy>=1.10.0
+ 
+# --- Fuzzy matching (duplicados difusos) ---
+thefuzz>=0.20.0
+python-Levenshtein>=0.21.0  # Acelera thefuzz 10x (usa C)
+ 
+# --- Ya incluidos en Python (no requieren pip) ---
+# ast, re, io, hashlib, unicodedata, datetime

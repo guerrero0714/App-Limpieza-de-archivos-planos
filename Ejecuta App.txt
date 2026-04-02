@@ -1,0 +1,7 @@
+Instalar librerias
+
+pip install -r requirements.txt
+streamlit run dataclean_pro_v4.py
+
+
+http://localhost:8501
